@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+body {
+  font-family: var(--font-sans), sans-serif;
+}
+
+@layer utilities {
+  .font-display-slanted {
+    font-family: var(--font-display), Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .hero-headline-slant {
+    font-family: var(--font-display), Impact, sans-serif;
+    transform: rotate(-7.5deg) skewX(-8deg);
+    transform-origin: center center;
+    line-height: 0.92;
+    letter-spacing: 0.015em;
+  }
+
+  .text-stroke-front {
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(255, 255, 255, 0.85);
+  }
+
+  .clip-diagonal-card {
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+  }
+
+  .clip-cta-skew {
+    transform: skewX(-12deg);
+  }
+
+  .unskew-text {
+    transform: skewX(12deg);
+  }
+
+  @keyframes drift-slow {
+    0% {
+      transform: translate3d(0px, 0px, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(22px, -6px, 0) scale(1.03);
+    }
+    100% {
+      transform: translate3d(0px, 0px, 0) scale(1);
+    }
+  }
+
+  @keyframes drift-reverse {
+    0% {
+      transform: translate3d(0px, 0px, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(-18px, 6px, 0) scale(1.02);
+    }
+    100% {
+      transform: translate3d(0px, 0px, 0) scale(1);
+    }
+  }
+
+  .animate-cloud-slow {
+    animation: drift-slow 24s ease-in-out infinite;
+  }
+
+  .animate-cloud-reverse {
+    animation: drift-reverse 28s ease-in-out infinite;
+  }
+}

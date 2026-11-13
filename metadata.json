@@ -1,0 +1,6 @@
+{
+  "name": "COURT ACTION — High-Performance Tennis Club & Court Booking",
+  "description": "Elevate your game at COURT ACTION. Book championship clay, hard, and indoor grass tennis courts, join pro performance clinics, and experience kinetic scroll-driven court action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
